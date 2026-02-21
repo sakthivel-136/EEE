@@ -87,6 +87,10 @@ import asyncio
 
 current_key_idx = 0
 
+@app.get("/")
+async def root():
+    return {"status": "NEXUS IGGI Backend is running", "endpoints": ["/fetch-data", "/latest"]}
+
 @app.get("/fetch-data")
 async def fetch_energy_data():
     global current_key_idx
