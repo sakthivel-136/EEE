@@ -1,0 +1,33 @@
+# .gitignore for IGGI Project
+
+# Backend
+backend/venv/
+backend/__pycache__/
+backend/.env
+backend/*.log
+backend/EnergyHubs.json
+backend/.pytest_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# System
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+backend/out*.json
+backend/debug_data.json
+backend/test_*.py
+backend/list_*.py
+backend/wipe_*.py
