@@ -104,7 +104,7 @@ export default function IGGI_Dashboard() {
             <div className="flex flex-col justify-center">
               <h2 className="text-white font-black tracking-[0.2em] text-sm uppercase leading-tight">SAKTHI VEL C</h2>
               <div className="flex items-center gap-3 mt-1">
-                <p className="text-emerald-400 text-[9px] font-black uppercase tracking-widest"> CSE B</p>
+                <p className="text-emerald-400 text-[9px] font-black uppercase tracking-widest"> III CSE B</p>
                 <div className="w-1 h-1 rounded-full bg-slate-700" />
                 <p className="text-slate-500 text-[9px] font-mono tracking-[0.2em]">23UCS019</p>
               </div>
